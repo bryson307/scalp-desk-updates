@@ -4,4 +4,4 @@ This page holds the update files for the Scalp Desk app. The app checks here by 
 
 You don't need to download anything from here. When a new version is ready, the app shows an Update button.
 
-Scalp Desk is for paper trading only. It never places real orders.
+New accounts in Scalp Desk start on paper. It places real orders on Vest only if you turn that on for an account yourself.
